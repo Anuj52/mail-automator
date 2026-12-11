@@ -1,0 +1,3 @@
+num,status,company,role,to_emails,subject,body,resume_file,sent_at,error
+1,pending,Example AI Labs,ML Engineer (Fresher),hiring@example.com,"Application - ML Engineer - Your Name","Hi Hiring Team,`n`nI'm a recent engineering graduate with hands-on experience in Python, PyTorch, and FastAPI.`n`nBest,`nYour Name",,
+2,pending,Acme Data Corp,Data Scientist,careers@example.com,"Application - Data Scientist - Your Name","Hi Team,`n`nSharing my profile for the Data Scientist opening. Available immediately.`n`nBest,`nYour Name",,

@@ -1,0 +1,13 @@
+# Personal secrets & data (never commit)
+.env
+.env.*
+!.env.example
+*.csv
+!examples/*.csv
+*.pdf
+*.ics
+*.tmp
+*.log
+resumes/
+__pycache__/
+*.pyc
